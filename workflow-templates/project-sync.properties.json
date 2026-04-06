@@ -1,0 +1,6 @@
+{
+  "name": "Sync to Project",
+  "description": "Automatically add new issues to aladdin-project",
+  "iconName": "project-symlink-16",
+  "categories": ["Automation"]
+}

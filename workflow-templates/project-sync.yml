@@ -1,0 +1,8 @@
+name: Sync to Project
+on:
+  issues:
+    types: [opened]
+jobs:
+  sync:
+    uses: Aladdin-Security-Inc/.github/.github/workflows/add-to-project.yml@main
+    secrets: inherit

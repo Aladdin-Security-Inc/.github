@@ -1,0 +1,16 @@
+name: Add to Project
+
+on:
+  workflow_call:
+    secrets:
+      PROJECT_TOKEN:
+        required: true
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/add-to-project@v1
+        with:
+          project-url: https://github.com/orgs/Aladdin-Security-Inc/projects/2
+          github-token: ${{ secrets.PROJECT_TOKEN }}
