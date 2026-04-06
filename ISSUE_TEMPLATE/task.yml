@@ -1,0 +1,36 @@
+name: Task
+description: エージェントまたは人間が取り組むタスク
+labels: ["task"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+      description: 何をするか
+      placeholder: "認証APIにrate limitを追加する"
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: なぜこれが必要か
+      placeholder: "現状rate limitがなく、abuse対策ができていない"
+
+  - type: textarea
+    id: done-condition
+    attributes:
+      label: Done Condition
+      description: 完了条件（テスト、動作確認など）
+      placeholder: |
+        - [ ] 実装が完了している
+        - [ ] テストが通る
+        - [ ] 既存機能に影響がない
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: 参考情報、関連Issue、制約など（任意）
+      placeholder: "関連: #12, 既存の実装は src/middleware/ にある"
